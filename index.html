@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Leo Raj Solay | Oxide-Semiconductor Devices and BEOL 3D Integration</title>
+    <meta
+      name="description"
+      content="Leo Raj Solay is a Ph.D. Candidate in Electrical and Computer Engineering at KAUST, working on vertical In2O3 channel-all-around transistors, bottom-gate In2O3 thin-film transistors, and BEOL-compatible monolithic 3D integration."
+    />
+    <meta name="author" content="Leo Raj Solay" />
+    <meta name="theme-color" content="#12070B" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="canonical" href="https://lrsolay.github.io/" />
+    <meta property="og:title" content="Leo Raj Solay" />
+    <meta
+      property="og:description"
+      content="Ph.D. Candidate, Electrical and Computer Engineering, Advanced Semiconductor Laboratory, KAUST."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://lrsolay.github.io/" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Leo Raj Solay",
+        "email": "leoraj.solay@kaust.edu.sa",
+        "jobTitle": "Ph.D. Candidate, Electrical and Computer Engineering",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "King Abdullah University of Science and Technology"
+        },
+        "url": "https://lrsolay.github.io/",
+        "sameAs": [
+          "https://orcid.org/0000-0003-2026-3783",
+          "https://scholar.google.com/citations?hl=en&user=TXRCSooAAAAJ",
+          "https://www.linkedin.com/in/leo-raj-solay-576a32162",
+          "https://github.com/LRSolay"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="scroll-progress" aria-hidden="true">
+        <span class="scroll-progress-bar" id="scroll-progress-bar"></span>
+      </div>
+      <div class="wrap header-inner">
+        <a class="brand" href="#top">
+          <img class="brand-mark" src="assets/favicon.svg" alt="" width="38" height="38" />
+          <span class="brand-text">
+            <span class="brand-name">Leo Raj Solay</span>
+            <span class="brand-role">KAUST · ASL</span>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="visually-hidden">Menu</span>
+          <span aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="#research">Research</a></li>
+            <li><a href="#bulletin">Bulletin</a></li>
+            <li><a href="#publications">Publications</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#capabilities">Capabilities</a></li>
+            <li><a href="#honors">Honors</a></li>
+            <li><a href="#appointments">Appointments</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-name">
+        <svg class="hero-bg" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <pattern id="wafer-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+              <path d="M48 0H0V48" fill="none" stroke="#361622" stroke-width="1" />
+            </pattern>
+            <radialGradient id="wafer-fade" cx="78%" cy="28%" r="55%">
+              <stop offset="0%" stop-color="#8C1D3A" stop-opacity="0.22" />
+              <stop offset="100%" stop-color="#12070B" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <rect width="1440" height="720" fill="url(#wafer-grid)" />
+          <rect width="1440" height="720" fill="url(#wafer-fade)" />
+          <g fill="none" stroke="#DFB474" stroke-opacity="0.28" stroke-width="1.2">
+            <circle cx="1180" cy="210" r="168" />
+            <circle cx="1180" cy="210" r="118" />
+            <circle cx="1180" cy="210" r="68" />
+            <path d="M1012 210h336M1180 42v336" />
+          </g>
+          <g fill="none" stroke="#A82446" stroke-opacity="0.34" stroke-width="1.4">
+            <path d="M80 520h220v-70h160v90h210" />
+            <path d="M80 560h140v-40h90" />
+            <circle cx="300" cy="450" r="4" fill="#A82446" fill-opacity="0.5" />
+            <circle cx="460" cy="540" r="4" fill="#DFB474" fill-opacity="0.5" />
+          </g>
+        </svg>
+
+        <div class="wrap">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <p class="kicker">Advanced Semiconductor Laboratory · KAUST</p>
+              <h1 id="hero-name">Leo Raj Solay</h1>
+              <p class="hero-title-role">Ph.D. Candidate in Electrical &amp; Computer Engineering</p>
+              <p class="hero-affil">
+                CEMSE Division, King Abdullah University of Science and Technology
+              </p>
+              <p class="hero-summary">
+                Doctoral researcher in the Advanced Semiconductor Laboratory, advised by Prof. Xiaohang Li.
+                Current work centers on vertical In<sub>2</sub>O<sub>3</sub> channel-all-around transistors
+                and sputtered bottom-gate In<sub>2</sub>O<sub>3</sub> thin-film transistors for BEOL-compatible,
+                low-thermal-budget monolithic 3D integration and high-PPI display backplanes.
+              </p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="mailto:leoraj.solay@kaust.edu.sa">Email</a>
+                <a class="btn" href="https://orcid.org/0000-0003-2026-3783" rel="noopener noreferrer">ORCID</a>
+                <a
+                  class="btn"
+                  href="https://scholar.google.com/citations?hl=en&amp;user=TXRCSooAAAAJ"
+                  rel="noopener noreferrer"
+                  >Google Scholar</a
+                >
+                <a
+                  class="btn"
+                  href="https://www.linkedin.com/in/leo-raj-solay-576a32162"
+                  rel="noopener noreferrer"
+                  >LinkedIn</a
+                >
+                <a class="btn" href="https://github.com/LRSolay" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+
+            <figure class="portrait-frame">
+              <img
+                src="assets/leo-raj-solay.jpg"
+                alt="Portrait of Leo Raj Solay"
+                width="1600"
+                height="1067"
+              />
+            </figure>
+          </div>
+
+          <aside class="hero-panel" aria-label="Academic profile">
+            <h2>Profile</h2>
+            <ul class="meta-list">
+              <li>
+                <span class="meta-label">Appointment</span>
+                <span class="meta-value">Ph.D. Candidate, ECE · Expected 2027</span>
+              </li>
+              <li>
+                <span class="meta-label">Laboratory</span>
+                <span class="meta-value">
+                  Advanced Semiconductor Laboratory, KAUST
+                  <a
+                    class="asl-link"
+                    href="https://semiconductor.kaust.edu.sa/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Know more about ASL</a
+                  >
+                </span>
+              </li>
+              <li>
+                <span class="meta-label">Advisor</span>
+                <span class="meta-value">Prof. Xiaohang Li</span>
+              </li>
+              <li>
+                <span class="meta-label">Thesis</span>
+                <span class="meta-value"
+                  >Vertical In<sub>2</sub>O<sub>3</sub> Thin-Film Transistors for Scalable BEOL-Compatible 3D
+                  Integrated Electronics</span
+                >
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <div class="bulletin-strip" aria-label="Latest bulletin updates">
+        <div class="wrap bulletin-strip-inner">
+          <span class="bulletin-strip-label">Bulletin</span>
+          <div class="bulletin-marquee">
+            <div class="bulletin-marquee-track" id="bulletin-marquee-track"></div>
+          </div>
+          <a class="bulletin-strip-link" href="#bulletin">Full bulletin</a>
+        </div>
+      </div>
+
+      <section class="section" id="research" aria-labelledby="research-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Research Focus</p>
+            <h2 id="research-heading">Oxide Semiconductors, Vertical Transistors, and BEOL Integration</h2>
+            <p>
+              Research interests include oxide semiconductors, vertical channel-all-around and bottom-gate
+              oxide thin-film transistors, low-thermal-budget BEOL-compatible monolithic 3D integration,
+              high-PPI display backplanes, and contact and high-κ gate-dielectric interface engineering.
+            </p>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <div class="card-index">01</div>
+              <h3>Vertical In<sub>2</sub>O<sub>3</sub> Channel-All-Around Transistors &amp; Bottom-Gate TFTs</h3>
+              <p>
+                Design, end-to-end cleanroom fabrication, and device-physics analysis of
+                In<sub>2</sub>O<sub>3</sub> vertical channel-all-around transistors and sputtered
+                bottom-gate In<sub>2</sub>O<sub>3</sub> thin-film transistors.
+              </p>
+            </article>
+            <article class="card">
+              <div class="card-index">02</div>
+              <h3>BEOL-Compatible Low-Thermal-Budget &amp; Monolithic 3D Integration</h3>
+              <p>
+                Device work directed at BEOL-compatible, low-thermal-budget monolithic 3D and 2D-to-3D
+                stacking. The KAUST thesis addresses vertical In<sub>2</sub>O<sub>3</sub> thin-film
+                transistors for scalable BEOL-compatible 3D integrated electronics.
+              </p>
+            </article>
+            <article class="card">
+              <div class="card-index">03</div>
+              <h3>High-PPI Display Backplanes &amp; Contact/Interface Engineering</h3>
+              <p>
+                Oxide TFT platforms for high-PPI display backplanes, with contact and high-κ gate-dielectric
+                interface engineering. This includes low-resistance Ni/In<sub>2</sub>O<sub>3</sub> contacts
+                for BEOL-compatible integration.
+              </p>
+            </article>
+            <article class="card">
+              <div class="card-index">04</div>
+              <h3>Cleanroom Process Integration &amp; Device Characterization</h3>
+              <p>
+                Multi-layer process flows in the KAUST Core Labs cleanroom, covering ALD dielectrics and
+                spacers, sputtered channels and electrodes, direct-write lithography, lift-off, mask layout,
+                and electrical and materials characterization.
+              </p>
+            </article>
+          </div>
+          <p class="research-asl">
+            <a
+              class="asl-link"
+              href="https://semiconductor.kaust.edu.sa/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Know more about ASL</a
+            >
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="bulletin" aria-labelledby="bulletin-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Bulletin &amp; Research Log</p>
+            <h2 id="bulletin-heading">Milestones and experiment plans since August 2023</h2>
+            <p>
+              A running record of academic milestones, research plans, and leadership activities from the
+              start of the KAUST Ph.D. through the 2027 roadmap.
+            </p>
+          </div>
+          <div class="bulletin-toolbar">
+            <div class="filter-row" role="group" aria-label="Filter bulletin entries">
+              <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+              <button class="filter-btn" type="button" data-filter="research" aria-pressed="false">
+                Research &amp; Experiment Plans
+              </button>
+              <button class="filter-btn" type="button" data-filter="academic" aria-pressed="false">
+                Academic Milestones
+              </button>
+              <button class="filter-btn" type="button" data-filter="life" aria-pressed="false">
+                Life &amp; Leadership
+              </button>
+            </div>
+          </div>
+          <p class="bulletin-status" id="bulletin-status" aria-live="polite">15 of 15 bulletin entries shown</p>
+          <p class="bulletin-empty" id="bulletin-empty">No bulletin entries match the current filter.</p>
+          <div class="bulletin-list" id="bulletin-list"></div>
+          <noscript>
+            <p class="bulletin-body">
+              Enable JavaScript to view the bulletin filters. The latest public updates include the December
+              2026 ASL Research Tournament prize and the accepted Nano Letters manuscript.
+            </p>
+          </noscript>
+        </div>
+      </section>
+
+      <section class="section" id="publications" aria-labelledby="publications-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Publications</p>
+            <h2 id="publications-heading">Peer-reviewed journal and conference papers</h2>
+            <p>
+              Fifteen journal articles, including one accepted manuscript, and six conference papers.
+              Ten of these publications are first-author. Each published record links to its DOI.
+            </p>
+          </div>
+
+          <div class="pub-toolbar">
+            <div class="filter-row" role="group" aria-label="Filter publications">
+              <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+              <button class="filter-btn" type="button" data-filter="first" aria-pressed="false">First-Author</button>
+              <button class="filter-btn" type="button" data-filter="journal" aria-pressed="false">Journal Articles</button>
+              <button class="filter-btn" type="button" data-filter="conference" aria-pressed="false">
+                Conference Papers
+              </button>
+            </div>
+            <div class="search-field">
+              <label for="pub-search">Search publications</label>
+              <input
+                id="pub-search"
+                type="search"
+                placeholder="Search by title, author, venue, year, or DOI"
+                autocomplete="off"
+              />
+            </div>
+          </div>
+
+          <p class="pub-status" id="pub-status" aria-live="polite">21 of 21 publications shown</p>
+          <p class="pub-empty" id="pub-empty">No publications match the current filter and search.</p>
+
+          <div class="pub-list" id="pub-list">
+            <article
+              class="pub-card"
+              data-kind="journal"
+              data-first="true"
+              data-search="vertical in2o3 channel all around transistors nano letters accepted 2027 l r solay s yuvaraja g melinte d raja n aslam g mainali n yousf a arshad z jiang p a miranda cortez x li first author"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2027</span>
+                <span class="badge">Journal</span>
+                <span class="badge badge-first">First author</span>
+                <span class="badge badge-accepted">Accepted (to appear 2027)</span>
+              </div>
+              <h3 class="pub-title">Vertical In<sub>2</sub>O<sub>3</sub> Channel All Around Transistors</h3>
+              <p class="pub-authors">
+                <strong>L. R. Solay</strong>, S. Yuvaraja, G. Melinte, D. Raja, N. Aslam, G. Mainali, N. Yousf,
+                A. Arshad, Z. Jiang, P. A. Miranda Cortez, and X. Li
+              </p>
+              <p class="pub-venue"><em>Nano Letters</em>. Accepted (to appear 2027).</p>
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="journal"
+              data-first="true"
+              data-search="engineering low-resistance ni/in2o3 contacts for beol compatible integration applied physics letters 2026 10.1063/5.0296657 l r solay first author"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2026</span>
+                <span class="badge">Journal</span>
+                <span class="badge badge-first">First author</span>
+              </div>
+              <h3 class="pub-title">
+                Engineering low-resistance Ni/In<sub>2</sub>O<sub>3</sub> contacts for BEOL compatible integration
+              </h3>
+              <p class="pub-authors">
+                <strong>L. R. Solay</strong>, G. Melinte, G. Mainali, D. Chettri, P. A. Miranda Cortez, Z. Jiang,
+                S. Yuvaraja, N. Xiao, and X. Li
+              </p>
+              <p class="pub-venue"><em>Applied Physics Letters</em>, 128(5), 053501 (2026).</p>
+              <a class="pub-doi" href="https://doi.org/10.1063/5.0296657" rel="noopener noreferrer"
+                >https://doi.org/10.1063/5.0296657</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="journal"
+              data-first="false"
+              data-search="temperature-dependent characteristics of monolithic beta-ga2o3 resistor-transistor-logic inverter physica status solidi a 2026 10.1002/pssa.70602 g mainali d chettri l r solay n yousf x li"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2026</span>
+                <span class="badge">Journal</span>
+              </div>
+              <h3 class="pub-title">
+                Temperature-Dependent Characteristics of Monolithic β-Ga<sub>2</sub>O<sub>3</sub>
+                Resistor–Transistor–Logic Inverter
+              </h3>
+              <p class="pub-authors">
+                G. Mainali, D. Chettri, <strong>L. R. Solay</strong>, N. Yousf, and X. Li
+              </p>
+              <p class="pub-venue"><em>physica status solidi (a)</em>, 223(23), e70602 (2026).</p>
+              <a class="pub-doi" href="https://doi.org/10.1002/pssa.70602" rel="noopener noreferrer"
+                >https://doi.org/10.1002/pssa.70602</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="journal"
+              data-first="false"
+              data-search="atomic layer etching-enabled interface engineering for reduced subthreshold swing and improved uniformity in p-channel gan mosfets applied physics letters 2026 10.1063/5.0319913 z jiang l r solay x li"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2026</span>
+                <span class="badge">Journal</span>
+              </div>
+              <h3 class="pub-title">
+                Atomic layer etching-enabled interface engineering for reduced subthreshold swing and improved
+                uniformity in p-channel GaN MOSFETs
+              </h3>
+              <p class="pub-authors">
+                Z. Jiang, Z. Liu, T. Liu, H. Cao, S. Yuvaraja, G. I. Maciel García, C. Wang, P. A. Miranda-Cortez,
+                <strong>L. R. Solay</strong>, K. Ren, G. Melinte, C. Florica, M. Kumar, and X. Li
+              </p>
+              <p class="pub-venue"><em>Applied Physics Letters</em>, 128(15), 153504 (2026).</p>
+              <a class="pub-doi" href="https://doi.org/10.1063/5.0319913" rel="noopener noreferrer"
+                >https://doi.org/10.1063/5.0319913</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="journal"
+              data-first="false"
+              data-search="three-dimensional integrated hybrid complementary circuits for large-area electronics nature electronics 2025 10.1038/s41928-025-01469-0 s yuvaraja l r solay x li"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2025</span>
+                <span class="badge">Journal</span>
+              </div>
+              <h3 class="pub-title">
+                Three-dimensional integrated hybrid complementary circuits for large-area electronics
+              </h3>
+              <p class="pub-authors">
+                S. Yuvaraja, M. I. Nugraha, Q. He, <strong>L. R. Solay</strong>, P. A. Miranda Cortez, N. Xiao,
+                M. Heeney, T. D. Anthopoulos, and X. Li
+              </p>
+              <p class="pub-venue"><em>Nature Electronics</em>, 8(10), 969–980 (2025).</p>
+              <a class="pub-doi" href="https://doi.org/10.1038/s41928-025-01469-0" rel="noopener noreferrer"
+                >https://doi.org/10.1038/s41928-025-01469-0</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="journal"
+              data-first="true"
+              data-search="design and sensitivity analysis of gaa nanowire dopingless fet based label free biosensor physica scripta 2024 10.1088/1402-4896/ad4926 l r solay first author"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2024</span>
+                <span class="badge">Journal</span>
+                <span class="badge badge-first">First author</span>
+              </div>
+              <h3 class="pub-title">
+                Design and sensitivity analysis of GAA nanowire dopingless FET based label free biosensor
+              </h3>
+              <p class="pub-authors">
+                <strong>L. R. Solay</strong>, N. Kumar, S. Singh, S. I. Amin, S. Yuvaraja, and S. Anand
+              </p>
+              <p class="pub-venue"><em>Physica Scripta</em>, 99(6), 065040 (2024).</p>
+              <a class="pub-doi" href="https://doi.org/10.1088/1402-4896/ad4926" rel="noopener noreferrer"
+                >https://doi.org/10.1088/1402-4896/ad4926</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="journal"
+              data-first="false"
+              data-search="implementation of gate-all-around gate-engineered charge plasma nanowire fet-based common source amplifier micromachines 2023 10.3390/mi14071357 s singh l r solay"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2023</span>
+                <span class="badge">Journal</span>
+              </div>
+              <h3 class="pub-title">
+                Implementation of Gate-All-Around Gate-Engineered Charge Plasma Nanowire FET-Based Common Source
+                Amplifier
+              </h3>
+              <p class="pub-authors">
+                S. Singh, <strong>L. R. Solay</strong>, S. Anand, N. Kumar, R. Ranjan, and A. Singh
+              </p>
+              <p class="pub-venue"><em>Micromachines</em>, 14(7), 1357 (2023).</p>
+              <a class="pub-doi" href="https://doi.org/10.3390/mi14071357" rel="noopener noreferrer"
+                >https://doi.org/10.3390/mi14071357</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="journal"
+              data-first="true"
+              data-search="design and performance analysis of gate-all-around negative capacitance dopingless nanowire tunnel field effect transistor semiconductor science and technology 2022 10.1088/1361-6641/ac86e9 l r solay first author"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2022</span>
+                <span class="badge">Journal</span>
+                <span class="badge badge-first">First author</span>
+              </div>
+              <h3 class="pub-title">
+                Design and performance analysis of gate-all-around negative capacitance dopingless nanowire
+                tunnel field effect transistor
+              </h3>
+              <p class="pub-authors">
+                <strong>L. R. Solay</strong>, N. Kumar, S. I. Amin, P. Kumar, and S. Anand
+              </p>
+              <p class="pub-venue"><em>Semiconductor Science and Technology</em>, 37(11), 115001 (2022).</p>
+              <a class="pub-doi" href="https://doi.org/10.1088/1361-6641/ac86e9" rel="noopener noreferrer"
+                >https://doi.org/10.1088/1361-6641/ac86e9</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="journal"
+              data-first="true"
+              data-search="investigation of common source amplifier circuit using gate stack-based gaa dopingless nanowire field effect transistor ecs journal of solid state science and technology 2022 10.1149/2162-8777/ac8953 l r solay first author"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2022</span>
+                <span class="badge">Journal</span>
+                <span class="badge badge-first">First author</span>
+              </div>
+              <h3 class="pub-title">
+                Investigation of Common Source Amplifier Circuit using Gate Stack-Based GAA Dopingless Nanowire
+                Field Effect Transistor
+              </h3>
+              <p class="pub-authors">
+                <strong>L. R. Solay</strong>, P. Kumar, S. I. Amin, and S. Anand
+              </p>
+              <p class="pub-venue">
+                <em>ECS Journal of Solid State Science and Technology</em>, 11(8), 083012 (2022).
+              </p>
+              <a class="pub-doi" href="https://doi.org/10.1149/2162-8777/ac8953" rel="noopener noreferrer"
+                >https://doi.org/10.1149/2162-8777/ac8953</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="journal"
+              data-first="false"
+              data-search="design and implementation of negative capacitance based electrostatic doped double gate tunnel field effect transistor silicon 2022 10.1007/s12633-022-01932-z m a lone l r solay"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2022</span>
+                <span class="badge">Journal</span>
+              </div>
+              <h3 class="pub-title">
+                Design and Implementation of Negative Capacitance Based Electrostatic Doped Double Gate Tunnel
+                Field Effect Transistor
+              </h3>
+              <p class="pub-authors">
+                M. A. Lone, <strong>L. R. Solay</strong>, A. Singh, S. I. Amin, and S. Anand
+              </p>
+              <p class="pub-venue"><em>Silicon</em>, 14(18), 12293–12301 (2022).</p>
+              <a class="pub-doi" href="https://doi.org/10.1007/s12633-022-01932-z" rel="noopener noreferrer"
+                >https://doi.org/10.1007/s12633-022-01932-z</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="journal"
+              data-first="false"
+              data-search="doping-less tfet based common source amplifier implementation and behaviour analysis under symmetric and asymmetric conditions silicon 2022 10.1007/s12633-022-01921-2 a bhardwaj l r solay"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2022</span>
+                <span class="badge">Journal</span>
+              </div>
+              <h3 class="pub-title">
+                Doping-less TFET Based Common Source Amplifier Implementation and Behaviour Analysis Under
+                Symmetric and Asymmetric Conditions
+              </h3>
+              <p class="pub-authors">
+                A. Bhardwaj, <strong>L. R. Solay</strong>, N. Kumar, S. I. Amin, A. Singh, B. Raj, P. Kumar, and
+                S. Anand
+              </p>
+              <p class="pub-venue"><em>Silicon</em>, 14(18), 12251–12260 (2022).</p>
+              <a class="pub-doi" href="https://doi.org/10.1007/s12633-022-01921-2" rel="noopener noreferrer"
+                >https://doi.org/10.1007/s12633-022-01921-2</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="journal"
+              data-first="true"
+              data-search="enhancing the design and performance of a gate-all-around gaa charge plasma nanowire field-effect transistor with the help of the negative-capacitance technique journal of computational electronics 2021 10.1007/s10825-021-01808-2 l r solay first author"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2021</span>
+                <span class="badge">Journal</span>
+                <span class="badge badge-first">First author</span>
+              </div>
+              <h3 class="pub-title">
+                Enhancing the design and performance of a gate-all-around (GAA) charge plasma nanowire
+                field-effect transistor with the help of the negative-capacitance technique
+              </h3>
+              <p class="pub-authors">
+                <strong>L. R. Solay</strong>, S. I. Amin, P. Kumar, and S. Anand
+              </p>
+              <p class="pub-venue"><em>Journal of Computational Electronics</em>, 20(6), 2350–2359 (2021).</p>
+              <a class="pub-doi" href="https://doi.org/10.1007/s10825-021-01808-2" rel="noopener noreferrer"
+                >https://doi.org/10.1007/s10825-021-01808-2</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="journal"
+              data-first="true"
+              data-search="design of dual-gate p-type imos based industrial purpose pressure sensor silicon 2021 10.1007/s12633-020-00785-8 l r solay first author"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2021</span>
+                <span class="badge">Journal</span>
+                <span class="badge badge-first">First author</span>
+              </div>
+              <h3 class="pub-title">Design of Dual-Gate P-type IMOS Based Industrial Purpose Pressure Sensor</h3>
+              <p class="pub-authors">
+                <strong>L. R. Solay</strong>, S. Singh, N. Kumar, S. I. Amin, and S. Anand
+              </p>
+              <p class="pub-venue"><em>Silicon</em>, 13(12), 4633–4640 (2021).</p>
+              <a class="pub-doi" href="https://doi.org/10.1007/s12633-020-00785-8" rel="noopener noreferrer"
+                >https://doi.org/10.1007/s12633-020-00785-8</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="journal"
+              data-first="false"
+              data-search="design and analog performance analysis of triple material gate based doping-less tunnel field effect transistor journal of nanoelectronics and optoelectronics 2019 10.1166/jno.2019.2662 u mushtaq l r solay"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2019</span>
+                <span class="badge">Journal</span>
+              </div>
+              <h3 class="pub-title">
+                Design and Analog Performance Analysis of Triple Material Gate Based Doping-Less Tunnel Field
+                Effect Transistor
+              </h3>
+              <p class="pub-authors">
+                U. Mushtaq, <strong>L. R. Solay</strong>, S. I. Amin, and S. Anand
+              </p>
+              <p class="pub-venue"><em>Journal of Nanoelectronics and Optoelectronics</em>, 14(8), 1177–1182 (2019).</p>
+              <a class="pub-doi" href="https://doi.org/10.1166/jno.2019.2662" rel="noopener noreferrer"
+                >https://doi.org/10.1166/jno.2019.2662</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="journal"
+              data-first="true"
+              data-search="design and analysis of gate engineered dual material gate double gate impact ionization metal oxide semiconductor transactions on electrical and electronic materials 2019 10.1007/s42341-018-0080-2 l r solay first author"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2019</span>
+                <span class="badge">Journal</span>
+                <span class="badge badge-first">First author</span>
+              </div>
+              <h3 class="pub-title">
+                Design and Analysis of Gate Engineered Dual Material Gate Double Gate Impact Ionization Metal
+                Oxide Semiconductor
+              </h3>
+              <p class="pub-authors">
+                <strong>L. R. Solay</strong>, S. Singh, S. I. Amin, and S. Anand
+              </p>
+              <p class="pub-venue">
+                <em>Transactions on Electrical and Electronic Materials</em>, 20(2), 132–140 (2019).
+              </p>
+              <a class="pub-doi" href="https://doi.org/10.1007/s42341-018-0080-2" rel="noopener noreferrer"
+                >https://doi.org/10.1007/s42341-018-0080-2</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="conference"
+              data-first="false"
+              data-search="design and investigation of sram using charge plasma dopingless nanowire fet wconf 2023 10.1109/wconf58270.2023.10235218 p goel l r solay"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2023</span>
+                <span class="badge">Conference</span>
+              </div>
+              <h3 class="pub-title">Design and Investigation of SRAM using Charge Plasma Dopingless Nanowire FET</h3>
+              <p class="pub-authors">
+                P. Goel, M. G. Agrawal, S. Anand, P. Kumar, and <strong>L. R. Solay</strong>
+              </p>
+              <p class="pub-venue">
+                2023 World Conference on Communication &amp; Computing (WCONF), pp. 1–8 (2023).
+              </p>
+              <a class="pub-doi" href="https://doi.org/10.1109/WCONF58270.2023.10235218" rel="noopener noreferrer"
+                >https://doi.org/10.1109/WCONF58270.2023.10235218</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="conference"
+              data-first="false"
+              data-search="design and implementation of cs amplifier using si0.5ge0.5 source based gate all around dopingless nanotube tunnel fet wconf 2023 10.1109/wconf58270.2023.10234968 v thalapalli l r solay"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2023</span>
+                <span class="badge">Conference</span>
+              </div>
+              <h3 class="pub-title">
+                Design and Implementation of CS Amplifier using Si<sub>0.5</sub>Ge<sub>0.5</sub> Source Based Gate
+                All Around Dopingless Nanotube Tunnel FET
+              </h3>
+              <p class="pub-authors">
+                V. Thalapalli, T. N. Konathala, <strong>L. R. Solay</strong>, and P. Kumar
+              </p>
+              <p class="pub-venue">
+                2023 World Conference on Communication &amp; Computing (WCONF), pp. 1–6 (2023).
+              </p>
+              <a class="pub-doi" href="https://doi.org/10.1109/WCONF58270.2023.10234968" rel="noopener noreferrer"
+                >https://doi.org/10.1109/WCONF58270.2023.10234968</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="conference"
+              data-first="false"
+              data-search="design and analysis of 6t sram implementation upon dual gate junctionless fet conit 2023 10.1109/conit59222.2023.10205575 a adlakha l r solay"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2023</span>
+                <span class="badge">Conference</span>
+              </div>
+              <h3 class="pub-title">
+                Design and Analysis of 6T SRAM Implementation upon Dual Gate Junctionless FET
+              </h3>
+              <p class="pub-authors">
+                A. Adlakha, W. Hussain, <strong>L. R. Solay</strong>, S. I. Amin, S. Anand, and P. Kumar
+              </p>
+              <p class="pub-venue">
+                2023 3rd International Conference on Intelligent Technologies (CONIT), pp. 1–6 (2023).
+              </p>
+              <a class="pub-doi" href="https://doi.org/10.1109/CONIT59222.2023.10205575" rel="noopener noreferrer"
+                >https://doi.org/10.1109/CONIT59222.2023.10205575</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="conference"
+              data-first="false"
+              data-search="design of negative capacitance based dopantfree junctionless nanowire tunnel fet for analog and linearity analysis icces 2023 10.1109/icces57224.2023.10192700 e latief l r solay"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2023</span>
+                <span class="badge">Conference</span>
+              </div>
+              <h3 class="pub-title">
+                Design of Negative Capacitance based Dopantfree Junctionless Nanowire Tunnel FET for Analog and
+                Linearity Analysis
+              </h3>
+              <p class="pub-authors">
+                E. Latief, P. Kumar, S. Anand, and <strong>L. R. Solay</strong>
+              </p>
+              <p class="pub-venue">
+                2023 8th International Conference on Communication and Electronics Systems (ICCES), pp. 117–122
+                (2023).
+              </p>
+              <a class="pub-doi" href="https://doi.org/10.1109/ICCES57224.2023.10192700" rel="noopener noreferrer"
+                >https://doi.org/10.1109/ICCES57224.2023.10192700</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="conference"
+              data-first="true"
+              data-search="design and analysis of gate-all-around gaa triple material gate charge plasma nanowire fet centcon 2021 10.1109/centcon52345.2021.9688087 l r solay first author"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2021</span>
+                <span class="badge">Conference</span>
+                <span class="badge badge-first">First author</span>
+              </div>
+              <h3 class="pub-title">
+                Design and Analysis of Gate-All-Around (GAA) Triple Material Gate Charge Plasma Nanowire FET
+              </h3>
+              <p class="pub-authors">
+                <strong>L. R. Solay</strong>, S. Anand, S. I. Amin, and P. Kumar
+              </p>
+              <p class="pub-venue">
+                2021 International Conference on Disruptive Technologies for Multi-Disciplinary Research and
+                Applications (CENTCON), pp. 85–89 (2021).
+              </p>
+              <a class="pub-doi" href="https://doi.org/10.1109/CENTCON52345.2021.9688087" rel="noopener noreferrer"
+                >https://doi.org/10.1109/CENTCON52345.2021.9688087</a
+              >
+            </article>
+
+            <article
+              class="pub-card"
+              data-kind="conference"
+              data-first="true"
+              data-search="design and analysis of gate engineered gate-all-around gaa charge plasma nanowire field effect transistor i2ct 2021 10.1109/i2ct51068.2021.9417999 l r solay first author"
+            >
+              <div class="pub-badges">
+                <span class="badge badge-year">2021</span>
+                <span class="badge">Conference</span>
+                <span class="badge badge-first">First author</span>
+              </div>
+              <h3 class="pub-title">
+                Design and Analysis of Gate Engineered Gate-All-Around (GAA) Charge Plasma Nanowire Field Effect
+                Transistor
+              </h3>
+              <p class="pub-authors">
+                <strong>L. R. Solay</strong>, P. Kumar, S. I. Amin, and S. Anand
+              </p>
+              <p class="pub-venue">
+                2021 6th International Conference for Convergence in Technology (I2CT), pp. 1–5 (2021).
+              </p>
+              <a class="pub-doi" href="https://doi.org/10.1109/I2CT51068.2021.9417999" rel="noopener noreferrer"
+                >https://doi.org/10.1109/I2CT51068.2021.9417999</a
+              >
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience" aria-labelledby="experience-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Experience &amp; Education</p>
+            <h2 id="experience-heading">Doctoral research, earlier degrees, and academic appointments</h2>
+            <p>
+              Current doctoral work at KAUST follows the M.Tech. in VLSI, with visiting research and teaching
+              appointments in India.
+            </p>
+          </div>
+
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-date">Aug 2023 – Expected 2027</div>
+              <div>
+                <h3>Ph.D. Candidate, Electrical and Computer Engineering</h3>
+                <p class="timeline-org">
+                  King Abdullah University of Science and Technology (KAUST)
+                </p>
+                <p>
+                  CEMSE Division. Advisor: Prof. Xiaohang Li, Advanced Semiconductor Laboratory. GPA: 3.52 / 4.0.
+                  Qualifiers: December 2023. Proposal: December 2025. Thesis: Vertical In<sub>2</sub>O<sub>3</sub>
+                  Thin-Film Transistors for Scalable BEOL-Compatible 3D Integrated Electronics.
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-date">Aug 2023 – Present</div>
+              <div>
+                <h3>Doctoral Researcher, Advanced Semiconductor Laboratory</h3>
+                <p class="timeline-org">KAUST Core Labs cleanroom</p>
+                <p>
+                  Advisor: Prof. Xiaohang Li. Work in the 2,000 m² Class 1000 (ISO 6) and Class 100 (ISO 5)
+                  cleanroom on vertical In<sub>2</sub>O<sub>3</sub> channel-all-around transistors,
+                  bottom-gate In<sub>2</sub>O<sub>3</sub> thin-film transistors, process integration, contact
+                  engineering, and device characterization. Contributions include fabrication and
+                  characterization for collaborative 3D integrated hybrid complementary circuits, ALE-engineered
+                  p-channel GaN MOSFETs, and monolithic β-Ga<sub>2</sub>O<sub>3</sub> RTL inverters.
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-date">Sep 2026 – Present</div>
+              <div>
+                <h3>President, KAUST Student Programming Board</h3>
+                <p class="timeline-org">KAUST</p>
+                <p>
+                  Leading the SPB Executive Team. Previously served as Executive Board Member,
+                  Sep 2025 – Sep 2026.
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-date">Fall 2025 and Fall 2026</div>
+              <div>
+                <h3>Orientation Leader</h3>
+                <p class="timeline-org">KAUST</p>
+                <p>Welcomed incoming graduate students to KAUST.</p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-date">Jan 2024 – Feb 2024</div>
+              <div>
+                <h3>Mentor, Microelectronics Winter Camp</h3>
+                <p class="timeline-org">KAUST</p>
+                <p>
+                  Mentored undergraduate, master’s, and junior Ph.D. students in semiconductor device
+                  fundamentals, fabrication workflows, and research projects, and received a Certificate of
+                  Appreciation for the KAUST Microelectronics Winter Camp 2024. Ongoing laboratory mentorship
+                  within ASL.
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-date">Jul 2021 – Dec 2022</div>
+              <div>
+                <h3>Graduate Teaching Assistant</h3>
+                <p class="timeline-org">Department of ECE, Amity University Uttar Pradesh, Noida, India</p>
+                <p>
+                  Digital Electronics and Computer Organization with Prof. Pradeep Kumar (Aug – Dec 2022).
+                  Fundamentals of Semiconductor Devices with Prof. Sunny Anand (Jul 2021 – Jun 2022).
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-date">Jun 2020 – Mar 2021</div>
+              <div>
+                <h3>Visiting Research Student</h3>
+                <p class="timeline-org">National Institute of Technology Jalandhar, Punjab, India</p>
+                <p>
+                  Mentor: Dr. Naveen Kumar. Modeled and analyzed tunnel FET-based label-free biosensors,
+                  evaluating gate-all-around dopingless architectures and sensitivity metrics.
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-date">Jan 2020 – Mar 2020</div>
+              <div>
+                <h3>Visiting Research Student</h3>
+                <p class="timeline-org">National Institute of Technology Jalandhar, Punjab, India</p>
+                <p>
+                  Mentor: Dr. Sarabdeep Singh. Designed and simulated dual-gate p-type impact-ionization MOSFET
+                  pressure sensors for industrial sensing applications.
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-date">2017 – 2019</div>
+              <div>
+                <h3>M.Tech., Very Large Scale Integration (VLSI)</h3>
+                <p class="timeline-org">Amity University Uttar Pradesh, Noida, India</p>
+                <p>
+                  GPA: 8.54 / 10. Thesis: Design and Analysis of Single-Material Gate / Double-Gate Impact
+                  Ionization MOSFET-Based Pressure Sensor. Advisor: Dr. Sunny Anand. Co-Advisor: Dr. Naveen
+                  Kumar, University of Glasgow, UK.
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-date">2012 – 2016</div>
+              <div>
+                <h3>B.Tech., Electronics and Communication Engineering</h3>
+                <p class="timeline-org">
+                  Jawaharlal Nehru Technological University Hyderabad (Sri Venkateswara Engineering College),
+                  Telangana, India
+                </p>
+                <p>First Class.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="capabilities" aria-labelledby="capabilities-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Cleanroom &amp; Technical Capabilities</p>
+            <h2 id="capabilities-heading">Process, lithography, and characterization methods</h2>
+            <p>
+              Equipment and methods used for oxide-semiconductor device fabrication and analysis, as listed
+              in the current curriculum vitae.
+            </p>
+          </div>
+          <div class="cap-grid">
+            <article class="card cap-card">
+              <h3>Deposition &amp; Etch</h3>
+              <ul>
+                <li>Atomic layer deposition, Oxford Instruments PlasmaPro ASP, for gate dielectrics and spacers</li>
+                <li>Magnetron and ion-beam sputtering, Oxford Instruments, for In<sub>2</sub>O<sub>3</sub> channels and top/bottom electrode pads</li>
+                <li>Electron-beam evaporation</li>
+                <li>Dry and wet etching</li>
+              </ul>
+            </article>
+            <article class="card cap-card">
+              <h3>Lithography &amp; Mask Design</h3>
+              <ul>
+                <li>Direct laser writing, Heidelberg Instruments; 5 μm minimum feature, up to 4-inch wafers</li>
+                <li>Photolithography</li>
+                <li>Electron-beam lithography</li>
+                <li>LOR/AZ5214E bilayer lift-off</li>
+                <li>Mask layout in L-Edit with per-step GDSII export</li>
+              </ul>
+            </article>
+            <article class="card cap-card">
+              <h3>Electrical &amp; Material Characterization</h3>
+              <ul>
+                <li>Keithley 4200 parameter analyzer on a manual probe station for I–V and C–V measurements</li>
+                <li>Lakeshore Hall measurement system</li>
+                <li>Physical Property Measurement System (PPMS)</li>
+                <li>SEM, AFM, XRD, XPS, and surface profilometry</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="honors" aria-labelledby="honors-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Honors, Leadership &amp; Peer Review</p>
+            <h2 id="honors-heading">Awards, service, and reviewing</h2>
+          </div>
+          <div class="honor-grid">
+            <article class="card">
+              <h3>Honors and leadership</h3>
+              <ul class="honor-list">
+                <li>
+                  <strong>First Prize, ASL Research Tournament</strong>
+                  Advanced Semiconductor Laboratory, KAUST, 12 December 2026.
+                </li>
+                <li>
+                  <strong>ASL Research Reward 2026</strong>
+                  Awarded by Prof. Xiaohang Li for publishing two first-author journal papers within 12 months.
+                </li>
+                <li>
+                  <strong>2026 CEMSE Dean’s List &amp; Dean’s Award, KAUST (2026)</strong>
+                  Named to the 2026 CEMSE Dean’s List and Dean’s Award at KAUST.
+                </li>
+                <li>
+                  <strong>KAUST Ph.D. Fellowship</strong>
+                  King Abdullah University of Science and Technology, 2023 – Present.
+                </li>
+                <li>
+                  <strong>Trusted Reviewer, IOP Publishing / Electrochemical Society</strong>
+                  2025.
+                </li>
+                <li>
+                  <strong>President, KAUST Student Programming Board</strong>
+                  Sep 2026 – Present. Executive Board Member, Sep 2025 – Sep 2026.
+                </li>
+                <li>
+                  <strong>Orientation Leader, KAUST</strong>
+                  Fall 2025 and Fall 2026.
+                </li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Peer review and professional service</h3>
+              <ul class="review-list">
+                <li>
+                  Journal peer reviewer for ACS Nano, ACS Applied Electronic Materials, IEEE Transactions
+                  journals, IEEE Access, Semiconductor Science and Technology, ECS Journal of Solid State
+                  Science and Technology, Electronics Letters, Journal of Electronic Materials, Microsystem
+                  Technologies, Silicon, IETE Technical Review, and Microelectronics Journal.
+                </li>
+                <li>
+                  Reviewer Board Member, Journal of Research Updates in Polymer Science, Lifescience Global,
+                  2023.
+                </li>
+                <li>
+                  Technical Reviewer, IEEE Region 10 Symposium (TENSYMP 2022), Mumbai.
+                </li>
+              </ul>
+              <figure class="honor-visual">
+                <img
+                  src="assets/img/academic_honors.jpg"
+                  alt="Semiconductor crystal on an obsidian plinth framed by a golden laurel wreath."
+                  width="1280"
+                  height="720"
+                />
+              </figure>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="appointments" aria-labelledby="appointments-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Book an Appointment</p>
+            <h2 id="appointments-heading">Friday and Saturday meetings, by arrangement</h2>
+            <p>
+              Appointments are offered on Fridays and Saturdays only, in two 45-minute slots:
+              2:00 PM – 2:45 PM AST and 3:00 PM – 3:45 PM AST (Asia/Riyadh, UTC+3).
+            </p>
+          </div>
+
+          <div class="booking-layout">
+            <div class="card booking-panel">
+              <h3>Select a date and time</h3>
+              <p class="booking-note" id="booking-lead-note">
+                Available Friday and Saturday dates are listed below.
+              </p>
+              <div class="booking-dates" id="booking-dates" role="listbox" aria-label="Available appointment dates"></div>
+              <div class="booking-slots" id="booking-slots" aria-live="polite"></div>
+              <figure class="booking-visual">
+                <img
+                  src="assets/img/science_collaboration.jpg"
+                  alt="Two scientists collaborating over a glowing semiconductor wafer."
+                  width="1280"
+                  height="720"
+                />
+              </figure>
+              <p class="booking-sync-note" id="booking-sync-note"></p>
+              <div class="booking-schedule" id="booking-schedule" hidden></div>
+            </div>
+
+            <form class="card booking-form" id="booking-form" novalidate>
+              <h3>Appointment details</h3>
+              <div class="booking-field">
+                <label for="booking-name">Full Name</label>
+                <input id="booking-name" name="name" type="text" autocomplete="name" required />
+                <p class="booking-error" id="booking-name-error" hidden></p>
+              </div>
+              <div class="booking-field">
+                <label for="booking-email">Email Address</label>
+                <input id="booking-email" name="email" type="email" autocomplete="email" required />
+                <p class="booking-error" id="booking-email-error" hidden></p>
+              </div>
+              <div class="booking-field">
+                <label for="booking-affiliation">Affiliation / Role <span class="booking-optional">Optional</span></label>
+                <input
+                  id="booking-affiliation"
+                  name="affiliation"
+                  type="text"
+                  autocomplete="organization"
+                  placeholder="University, lab, or company"
+                />
+              </div>
+              <div class="booking-field">
+                <label for="booking-agenda">Discussion Topic &amp; Agenda</label>
+                <textarea
+                  id="booking-agenda"
+                  name="agenda"
+                  rows="5"
+                  required
+                  minlength="25"
+                  aria-describedby="booking-agenda-help"
+                ></textarea>
+                <p class="booking-help" id="booking-agenda-help">
+                  Please state what you want to discuss, including any background or questions.
+                  Minimum 25 characters. <span id="booking-agenda-count">0 / 25</span>
+                </p>
+                <p class="booking-error" id="booking-agenda-error" hidden></p>
+              </div>
+              <p class="booking-error" id="booking-slot-error" hidden></p>
+              <button class="btn btn-primary" type="submit" id="booking-submit">Request appointment</button>
+              <p class="booking-status" id="booking-status" role="status" aria-live="polite"></p>
+              <div class="booking-confirm" id="booking-confirm" hidden></div>
+            </form>
+          </div>
+          <noscript>
+            <p class="booking-note">
+              Enable JavaScript to view Friday and Saturday appointment dates. You may also write to
+              leoraj.solay@kaust.edu.sa.
+            </p>
+          </noscript>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="contact-heading">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="kicker">Contact</p>
+            <h2 id="contact-heading">Correspondence and academic profiles</h2>
+            <p>Curriculum vitae available on request.</p>
+          </div>
+          <div class="contact-grid">
+            <article class="card contact-card">
+              <h3>KAUST</h3>
+              <p>Leo Raj Solay</p>
+              <p>Ph.D. Candidate, Electrical and Computer Engineering</p>
+              <p>Advanced Semiconductor Laboratory, CEMSE Division</p>
+              <p>King Abdullah University of Science and Technology</p>
+              <p>
+                <a href="mailto:leoraj.solay@kaust.edu.sa">leoraj.solay@kaust.edu.sa</a>
+              </p>
+              <p>
+                <a class="btn" href="mailto:leoraj.solay@kaust.edu.sa?subject=CV%20request">Request CV</a>
+              </p>
+            </article>
+            <div>
+              <article class="card contact-card">
+                <h3>Professional &amp; Academic</h3>
+                <ul class="link-list">
+                  <li>
+                    <a href="mailto:leoraj.solay@kaust.edu.sa">Email: leoraj.solay@kaust.edu.sa</a>
+                  </li>
+                  <li>
+                    <a href="https://orcid.org/0000-0003-2026-3783" rel="noopener noreferrer"
+                      >ORCID: 0000-0003-2026-3783</a
+                    >
+                  </li>
+                  <li>
+                    <a
+                      href="https://scholar.google.com/citations?hl=en&amp;user=TXRCSooAAAAJ"
+                      rel="noopener noreferrer"
+                      >Google Scholar</a
+                    >
+                  </li>
+                  <li>
+                    <a href="https://www.linkedin.com/in/leo-raj-solay-576a32162" rel="noopener noreferrer"
+                      >LinkedIn</a
+                    >
+                  </li>
+                  <li><a href="https://github.com/LRSolay" rel="noopener noreferrer">GitHub</a></li>
+                </ul>
+              </article>
+              <article class="card contact-card contact-social">
+                <h3>Personal &amp; Social</h3>
+                <p class="contact-note">Personal profile, listed separately from academic and professional links.</p>
+                <ul class="link-list">
+                  <li>
+                    <a href="https://www.instagram.com/lrsolay/" rel="noopener noreferrer"
+                      >Instagram: @lrsolay</a
+                    >
+                  </li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>© 2026 Leo Raj Solay. KAUST.</p>
+        <div class="footer-links">
+          <a href="mailto:leoraj.solay@kaust.edu.sa">leoraj.solay@kaust.edu.sa</a>
+          <a class="footer-social" href="https://www.instagram.com/lrsolay/" rel="noopener noreferrer"
+            >Instagram @lrsolay</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" hidden>
+      <div class="lightbox-backdrop" data-lightbox-close></div>
+      <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+        <button class="lightbox-close" type="button" data-lightbox-close>Close</button>
+        <img class="lightbox-image" id="lightbox-image" alt="" />
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+      </div>
+    </div>
+
+    <script src="js/bulletin-data.js"></script>
+    <script src="js/booking.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
